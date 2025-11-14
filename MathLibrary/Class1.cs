@@ -65,6 +65,7 @@ namespace MathLibrary
             }
             return result;
         }
+
         public static bool SolveQuadratic(double a, double b, double c, out double? x1, out double? x2)
         {
             x1 = null;
@@ -84,7 +85,7 @@ namespace MathLibrary
 
             if (discriminant < 0)
             {
-                return false; 
+                return false;
             }
             else if (discriminant == 0)
             {
@@ -98,6 +99,44 @@ namespace MathLibrary
                 x2 = (-b - Math.Sqrt(discriminant)) / (2 * a);
                 return true;
             }
+        }
+
+        /// <summary>
+        /// Вычисляет площадь круга по радиусу
+        /// </summary>
+        public static double CircleArea(double radius)
+        {
+            if (radius <= 0)
+                throw new ArgumentException("Радиус должен быть положительным числом");
+
+            return Math.PI * radius * radius;
+        }
+
+        /// <summary>
+        /// Конвертирует температуру из Цельсия в Фаренгейт
+        /// </summary>
+        public static double CelsiusToFahrenheit(double celsius)
+        {
+            return celsius * 9 / 5 + 32;
+        }
+
+        /// <summary>
+        /// Конвертирует температуру из Фаренгейта в Цельсий
+        /// </summary>
+        public static double FahrenheitToCelsius(double fahrenheit)
+        {
+            return (fahrenheit - 32) * 5 / 9;
+        }
+
+        /// <summary>
+        /// Вычисляет гипотенузу прямоугольного треугольника по катетам
+        /// </summary>
+        public static double Hypotenuse(double a, double b)
+        {
+            if (a <= 0 || b <= 0)
+                throw new ArgumentException("Катеты должны быть положительными числами");
+
+            return Math.Sqrt(a * a + b * b);
         }
     }
 }

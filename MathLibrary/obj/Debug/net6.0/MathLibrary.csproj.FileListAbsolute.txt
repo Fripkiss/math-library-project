@@ -1,0 +1,11 @@
+D:\Users\shkuratova.mn2200\source\repos\MathLibrary\MathLibrary\bin\Debug\net6.0\MathLibrary.deps.json
+D:\Users\shkuratova.mn2200\source\repos\MathLibrary\MathLibrary\bin\Debug\net6.0\MathLibrary.dll
+D:\Users\shkuratova.mn2200\source\repos\MathLibrary\MathLibrary\bin\Debug\net6.0\MathLibrary.pdb
+D:\Users\shkuratova.mn2200\source\repos\MathLibrary\MathLibrary\obj\Debug\net6.0\MathLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\shkuratova.mn2200\source\repos\MathLibrary\MathLibrary\obj\Debug\net6.0\MathLibrary.AssemblyInfoInputs.cache
+D:\Users\shkuratova.mn2200\source\repos\MathLibrary\MathLibrary\obj\Debug\net6.0\MathLibrary.AssemblyInfo.cs
+D:\Users\shkuratova.mn2200\source\repos\MathLibrary\MathLibrary\obj\Debug\net6.0\MathLibrary.csproj.CoreCompileInputs.cache
+D:\Users\shkuratova.mn2200\source\repos\MathLibrary\MathLibrary\obj\Debug\net6.0\MathLibrary.dll
+D:\Users\shkuratova.mn2200\source\repos\MathLibrary\MathLibrary\obj\Debug\net6.0\refint\MathLibrary.dll
+D:\Users\shkuratova.mn2200\source\repos\MathLibrary\MathLibrary\obj\Debug\net6.0\MathLibrary.pdb
+D:\Users\shkuratova.mn2200\source\repos\MathLibrary\MathLibrary\obj\Debug\net6.0\ref\MathLibrary.dll

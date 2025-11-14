@@ -1,4 +1,4 @@
-﻿
+﻿// Code structure optimized and comments added" >> "MathLibrary/MathLibrary.cs
 
 // Demo application for testing all library features
 namespace MathLibrary.Client

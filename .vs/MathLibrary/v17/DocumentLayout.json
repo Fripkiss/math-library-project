@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "D:\\4pk1\\Testirovanie\\MathLibrary\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{847F8033-BC67-465D-80DF-41113CB2957C}|MathLibrary.Client\\MathLibrary.Client.csproj|d:\\4pk1\\testirovanie\\mathlibrary\\mathlibrary.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{847F8033-BC67-465D-80DF-41113CB2957C}|MathLibrary.Client\\MathLibrary.Client.csproj|solutionrelative:mathlibrary.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{40A3F5A2-BC3A-44A4-B9A3-FB8D45ABE644}|MathLibrary\\MathLibrary.csproj|d:\\4pk1\\testirovanie\\mathlibrary\\mathlibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{40A3F5A2-BC3A-44A4-B9A3-FB8D45ABE644}|MathLibrary\\MathLibrary.csproj|solutionrelative:mathlibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847F8033-BC67-465D-80DF-41113CB2957C}|MathLibrary.Client\\MathLibrary.Client.csproj|d:\\4pk1\\testirovanie\\mathlibrary\\mathlibrary.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847F8033-BC67-465D-80DF-41113CB2957C}|MathLibrary.Client\\MathLibrary.Client.csproj|solutionrelative:mathlibrary.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{40A3F5A2-BC3A-44A4-B9A3-FB8D45ABE644}|MathLibrary\\MathLibrary.csproj|d:\\4pk1\\testirovanie\\mathlibrary\\mathlibrary\\mathlibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -22,11 +22,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\4pk1\\Testirovanie\\MathLibrary\\MathLibrary.Client\\Program.cs",
               "RelativeDocumentMoniker": "MathLibrary.Client\\Program.cs",
@@ -51,13 +51,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Class1.cs",
               "DocumentMoniker": "D:\\4pk1\\Testirovanie\\MathLibrary\\MathLibrary\\Class1.cs",
               "RelativeDocumentMoniker": "MathLibrary\\Class1.cs",
               "ToolTip": "D:\\4pk1\\Testirovanie\\MathLibrary\\MathLibrary\\Class1.cs",
               "RelativeToolTip": "MathLibrary\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGgAAAA4AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-14T10:16:05.419Z",
               "EditorCaption": ""

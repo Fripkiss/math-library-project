@@ -1,6 +1,7 @@
 ﻿using System;
 
 // Enhanced error handling and input validation added
+// Performance optimizations applied" >> "MathLibrary/Calculator.cs
 namespace MathLibrary
 {
     public class Calculator

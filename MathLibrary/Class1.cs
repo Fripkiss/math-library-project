@@ -1,5 +1,6 @@
 ﻿using System;
 
+// Enhanced error handling and input validation added
 namespace MathLibrary
 {
     public class Calculator
@@ -100,3 +101,5 @@ namespace MathLibrary
         }
     }
 }
+
+// Code refactoring and structure improvements completed

@@ -1,5 +1,6 @@
 ﻿
 
+// Demo application for testing all library features
 namespace MathLibrary.Client
 
 {
